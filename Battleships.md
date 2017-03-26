@@ -10,14 +10,14 @@ Muhammad Abdullah Sultan
 ***
 
 Mohamad Abdurezza Zakaria
-*  StudentID
-*  Team leader of Suka Beliat
+*  4319672
+*  UI Coder of Suka Beliat
 
 ***
 
 Muhammad Hafiz bin Radzali
 *  100081843
-*  Team leader of Suka Beliat
+*  Game Coder of Suka Beliat
 
 ***
 
