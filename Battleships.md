@@ -21,6 +21,21 @@ Muhammad Hafiz bin Radzali
 
 ***
 
+***
+## Overview of the gameplay
 
+***
+***
 
+## User Interface
+
+***
+***
+
+## Gameplay
+
+***
+***
+
+## Assets
 ***
