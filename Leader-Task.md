@@ -4,5 +4,7 @@
 
 * The targeted platform for Battleships is computer based
 
-* 
+* The visual style of the game can either be 2d or 3d
+
+* Ambient sea water sounds and cannon sounds
 
