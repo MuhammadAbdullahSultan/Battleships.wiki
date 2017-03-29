@@ -4,6 +4,7 @@
 
 *    The board
 *    Different category of ships
+*    Main Menu
 
 ### Sounds
 *    Cannon Sound
