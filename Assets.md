@@ -3,8 +3,7 @@
 ### Images
 
 *    The board
-*    Different type of ships
-*    
+*    Different category of ships
 
 ### Sounds
 *    Cannon Sound
