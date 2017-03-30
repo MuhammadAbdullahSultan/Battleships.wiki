@@ -6,7 +6,7 @@
 
 * The visual style of the game can either be 2d or 3d
 
-* Ambient sea water sounds and cannon sounds
+* Ambient sea water sounds, cannon sounds and ship sinking sounds
 
 # **User Interface**
 
